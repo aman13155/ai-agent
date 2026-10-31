@@ -1,0 +1,37 @@
+[
+  {
+    "chunk_id": "DOC001_CHUNK_0",
+    "document_id": "DOC001",
+    "title": "Employee Leave Policy",
+    "category": "HR",
+    "text": "Employees are entitled to 20 days of paid annual leave.\n        Employees must submit leave requests to their managers.\n        Emergency leave must be reported to the HR department.\n        Unused leave is subject to company carry-forward rules."
+  },
+  {
+    "chunk_id": "DOC002_CHUNK_0",
+    "document_id": "DOC002",
+    "title": "Refund Policy",
+    "category": "Finance",
+    "text": "Customers can request a refund within 30 days of purchase.\n        Refund requests require a valid transaction ID.\n        Approved refunds are processed within 5 to 7 business days.\n        Digital products may have separate refund conditions."
+  },
+  {
+    "chunk_id": "DOC003_CHUNK_0",
+    "document_id": "DOC003",
+    "title": "Information Security Policy",
+    "category": "IT",
+    "text": "Employees must use multi-factor authentication.\n        Company passwords must never be shared.\n        Sensitive information must be encrypted.\n        Security incidents must be reported immediately."
+  },
+  {
+    "chunk_id": "DOC004_CHUNK_0",
+    "document_id": "DOC004",
+    "title": "Remote Work Policy",
+    "category": "HR",
+    "text": "Employees can request remote work with manager approval.\n        Employees must use company-approved devices.\n        Confidential company information must be accessed securely."
+  },
+  {
+    "chunk_id": "DOC005_CHUNK_0",
+    "document_id": "DOC005",
+    "title": "Customer Support Policy",
+    "category": "Support",
+    "text": "Customer support requests must be acknowledged within\n        one business day. Critical incidents must be escalated\n        to the technical support team. Support teams should\n        document the resolution of every customer issue."
+  }
+]
